@@ -42,8 +42,7 @@ Currently working in Higher Education, with professional experience at London So
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [My LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/deepakrajsubramani4dataimpact/))
-- 
+- LinkedIn: [https://www.linkedin.com/](https://www.linkedin.com/in/deepakrajsubramani4dataimpact/)
 ---
 
 ⭐ Thanks for visiting my profile!
