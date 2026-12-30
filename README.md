@@ -1,10 +1,9 @@
 # Hi, I'm Deepak! 👋
 
-### Data Analyst | Business Intelligence | Data Analytics
 
 I'm a Data Analyst passionate about transforming complex datasets into meaningful insights, developing interactive dashboards and automating reporting processes.
 
-Currently working in Higher Education, with professional experience at London South Bank University and the University of Leeds. Experienced in using data analytics and business intelligence tools to solve business problems, improve reporting efficiency and support data-driven decision-making.
+Currently working in Higher Education in the UK, with professional experience at London South Bank University and the University of Leeds. Experienced in using data analytics and business intelligence tools to solve business problems, improve reporting efficiency and support data-driven decision-making.
 
 ### 🛠️ Technical Skills
 
