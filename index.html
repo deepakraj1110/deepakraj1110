@@ -73,7 +73,7 @@ footer h2:after{margin:10px auto 0}
 footer p{color:#C9CED8;margin:16px 0 30px}
 footer .hero-btns{justify-content:center}
 footer .btn{background:#5BC0EB;border-color:#5BC0EB;color:#14213D}
-footer .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+footer .btn.ghost{background:#5BC0EB;color:#14213D;border-color:#5BC0EB}
 .credit{margin-top:60px;font-size:13px;color:#8A93A8}
 .sub{font-size:15px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#1B6A94;margin:30px 0 14px}
 .tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px}
@@ -119,6 +119,12 @@ nav .links{display:none;position:absolute;top:100%;left:0;right:0;max-width:none
 nav .links.open{display:flex}
 nav .links a{padding:12px 0}
 }
+</style>
+<style>
+section[id]>.wrap>h2,section[id]>h2{position:relative;text-align:center;padding:26px 0 14px;isolation:isolate}
+section[id]>.wrap>h2::after,section[id]>h2::after{content:"";position:absolute;bottom:0;left:50%;width:56px;height:4px;margin-left:-28px;background:#5BC0EB;border-radius:4px}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(20,33,61,.2)}
+article.card{border-top:4px solid transparent}article.card:hover{border-top-color:#5BC0EB}
 </style>
 </head>
 <body>
@@ -232,10 +238,11 @@ nav .links a{padding:12px 0}
 
 <footer id="contact"><div class="wrap">
  <h2>Let's talk</h2>
- <p>Happy to connect. The quickest way to reach me is email.</p>
+ <p>Get in touch, or explore more of my projects on GitHub.</p>
  <div class="hero-btns">
-  <a class="btn" href="mailto:deepakrajsubramani@gmail.com">Email me</a>
+  <a class="btn" href="mailto:deepakrajsubramani@gmail.com">Email</a>
   <a class="btn ghost" href="https://www.linkedin.com/in/deepakrajsubramani4dataimpact/" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn ghost" href="https://github.com/deepakraj1110" target="_blank" rel="noopener">GitHub</a>
   <a class="btn ghost" href="cv.pdf" download>Download CV</a>
  </div>
 </div></footer>
